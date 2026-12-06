@@ -5,7 +5,7 @@
 [![Clippy](https://img.shields.io/badge/clippy-passing-brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
 [![rustfmt](https://img.shields.io/badge/rustfmt-passing-brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
 [![cargo audit](https://img.shields.io/badge/cargo%20audit-high--severity%20gate-blue)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
-[![Contributors](https://img.shields.io/badge/contributors-229-brightgreen)](CONTRIBUTORS.md)
+[![Contributors](https://img.shields.io/github/contributors/Stellar-Richpay/RichpayAssetTwin?color=brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/graphs/contributors)
 
 > Maintained under **[Stellar-Richpay](https://github.com/Stellar-Richpay)** by [@Richardkingz2019](https://github.com/Richardkingz2019)
 
