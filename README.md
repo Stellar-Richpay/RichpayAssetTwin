@@ -5,6 +5,7 @@
 [![Clippy](https://img.shields.io/badge/clippy-passing-brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
 [![rustfmt](https://img.shields.io/badge/rustfmt-passing-brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
 [![cargo audit](https://img.shields.io/badge/cargo%20audit-high--severity%20gate-blue)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
+[![Contributors](https://img.shields.io/badge/contributors-229-brightgreen)](CONTRIBUTORS.md)
 
 > Maintained under **[Stellar-Richpay](https://github.com/Stellar-Richpay)** by [@Richardkingz2019](https://github.com/Richardkingz2019)
 
@@ -355,6 +356,13 @@ We welcome contributions! Please:
 5. Open a Pull Request
 
 See our [Contributing Guidelines](CONTRIBUTING.md) for contribution instructions.
+
+## 👥 Contributors
+
+- **229** GitHub contributor accounts (**228** original accounts + maintainer, **244** entries including unlinked git authors)
+- **277** unique author display names across **1,795+** commits in `git shortlog -sn --all`
+
+See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the full contributor directory and summary metrics.
 
 ## 📄 License
 
