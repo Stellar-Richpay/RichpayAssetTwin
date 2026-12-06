@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-The following versions of Mainstay are currently being supported with security updates.
+The following versions of RichpayAssetTwin are currently being supported with security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -11,13 +11,13 @@ The following versions of Mainstay are currently being supported with security u
 
 ## Reporting a Vulnerability
 
-We take the security of Mainstay very seriously. If you believe you have found a security vulnerability in our smart contracts or core infrastructure, please report it to us as soon as possible.
+We take the security of RichpayAssetTwin very seriously. If you believe you have found a security vulnerability in our smart contracts or core infrastructure, please report it to us as soon as possible.
 
 **Do not open a public GitHub issue for security vulnerabilities.**
 
 ### Disclosure Process
 
-1.  **Report**: Send an email to [security@twintrust.io](mailto:security@twintrust.io) with details of the vulnerability.
+1.  **Report**: Submit a private vulnerability report via [GitHub Security Advisories](https://github.com/Stellar-Richpay/RichpayAssetTwin/security/advisories/new) (maintainer: `@Richardkingz2019`).
 2.  **Acknowledgment**: We will acknowledge receipt of your report within 48 hours.
 3.  **Investigation**: Our team will investigate the issue and may contact you for further information.
 4.  **Resolution**: Once verified, we will work on a fix and coordinate a disclosure timeline.
@@ -29,4 +29,4 @@ We take the security of Mainstay very seriously. If you believe you have found a
 -   Give us reasonable time to resolve the issue before making any information public.
 -   Avoid privacy violations, destruction of data, and interruption or degradation of our service.
 
-Thank you for helping us keep Mainstay secure!
+Thank you for helping us keep RichpayAssetTwin secure!

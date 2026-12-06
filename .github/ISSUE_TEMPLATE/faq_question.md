@@ -20,6 +20,6 @@ If you know what the answer should say, describe it here.
 
 ## Existing FAQ entry (optional)
 
-If this is about an existing answer, link to it: https://github.com/TwinTrustMainstay/Mainstay/blob/main/docs/faq.md
+If this is about an existing answer, link to it: https://github.com/Stellar-Richpay/RichpayAssetTwin/blob/main/docs/faq.md
 
 Do not include personal data, private keys, or API keys in this issue.

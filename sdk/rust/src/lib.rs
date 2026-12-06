@@ -1,4 +1,4 @@
-//! Typed client helpers for Mainstay Soroban contracts.
+//! Typed client helpers for RichpayAssetTwin Soroban contracts.
 
 use asset_registry_bindings::AssetRegistryBindings;
 use engineer_registry_bindings::EngineerRegistryBindings;
@@ -203,11 +203,14 @@ pub use lending_bindings::{Loan, LoanStatus};
 pub use lifecycle_bindings::Priority;
 
 /// Convenient typed facade over a deployed Asset Registry contract.
-pub struct MainstayClient<'a> {
+pub struct RichpayAssetTwinClient<'a> {
     registry: AssetRegistryBindings<'a>,
 }
 
-impl<'a> MainstayClient<'a> {
+/// Backwards-compatible alias for [`RichpayAssetTwinClient`].
+pub type MainstayClient<'a> = RichpayAssetTwinClient<'a>;
+
+impl<'a> RichpayAssetTwinClient<'a> {
     /// Construct a client for an already deployed Asset Registry contract.
     pub fn new(env: &'a Env, contract_id: &'a Address) -> Self {
         Self {

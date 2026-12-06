@@ -78,7 +78,7 @@ def render_markdown(data):
         "",
         f"<!-- {GENERATED_NOTE} -->",
         "",
-        "Answers to common questions about Mainstay. Browse by topic below, or use the",
+        "Answers to common questions about RichpayAssetTwin. Browse by topic below, or use the",
         "[searchable FAQ page](faq/index.html).",
         "",
         "## Topics",
@@ -111,7 +111,7 @@ HTML_TEMPLATE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mainstay FAQ</title>
+  <title>RichpayAssetTwin FAQ</title>
   <!-- __GENERATED_NOTE__ -->
   <style>
     :root {
@@ -185,7 +185,7 @@ HTML_TEMPLATE = """<!doctype html>
     // only. See docs/faq/README.md before you configure it.
     const FEEDBACK_URL = "";
 
-    const VOTE_KEY = "mainstay-faq-votes";
+    const VOTE_KEY = "richpay-asset-twin-faq-votes";
     const data = JSON.parse(document.getElementById("faq-data").textContent);
     const topicsById = Object.fromEntries(data.topics.map((t) => [t.id, t]));
     const search = document.getElementById("q");

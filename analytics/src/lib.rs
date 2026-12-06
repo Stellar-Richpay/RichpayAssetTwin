@@ -1,4 +1,4 @@
-//! Predictive analytics for Mainstay maintenance planning (issue #1757).
+//! Predictive analytics for RichpayAssetTwin maintenance planning (issue #1757).
 //!
 //! The on-chain lifecycle contract keeps rule-based scoring. This crate adds
 //! trained models that run off-chain (in the indexer / backend), where

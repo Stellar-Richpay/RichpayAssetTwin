@@ -2,7 +2,7 @@
 
 > **Last updated:** 2026-09-26 · **Doc version:** 0.1.0
 
-Welcome to Mainstay! This guide will help you get up and running quickly. You'll learn how to set up the environment, run tests, deploy to testnet, and contribute effectively.
+Welcome to RichpayAssetTwin (originally Mainstay)! This guide will help you get up and running quickly. You'll learn how to set up the environment, run tests, deploy to testnet, and contribute effectively.
 
 **Time estimate:** 30-45 minutes for complete setup
 
@@ -20,8 +20,8 @@ Before you begin, ensure you have:
 ### 1. Clone and Install Dependencies
 
 ```bash
-git clone https://github.com/TwinTrustMainstay/Mainstay.git
-cd Mainstay
+git clone https://github.com/Stellar-Richpay/RichpayAssetTwin.git
+cd RichpayAssetTwin
 
 # Install Rust toolchain and WASM target
 rustup update
@@ -82,7 +82,7 @@ docker rm -f stellar-local
 Understanding the codebase layout helps you navigate effectively:
 
 ```
-Mainstay/
+RichpayAssetTwin/
 ├── contracts/               # Smart contract implementations
 │   ├── shared/             # Common types and utilities
 │   ├── asset-registry/     # Asset registration and tracking

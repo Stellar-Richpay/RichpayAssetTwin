@@ -1,11 +1,12 @@
-# Contributing to Mainstay
+# Contributing to RichpayAssetTwin
 
-Thank you for your interest in contributing to Mainstay.
+Thank you for your interest in contributing to RichpayAssetTwin (originally forked from `TwinTrustMainstay/Mainstay`).
 
 ## How to contribute
 - Report bugs with clear reproduction steps.
 - Request new features with motivation and acceptance criteria.
 - Keep pull requests focused and linked to the relevant issue or task.
+- Preserve existing commit history and contributor attribution when syncing from `upstream`.
 
 ## Pull request process
 - Base PRs on `main`.

@@ -1,18 +1,20 @@
-# Mainstay — Proof of Maintenance for Industrial Assets
+# RichpayAssetTwin — Verifiable Digital-Twin Maintenance Ledger
 
-[![CI](https://github.com/marvs8/Mainstay/actions/workflows/ci.yml/badge.svg)](https://github.com/marvs8/Mainstay/actions/workflows/ci.yml)
-[![WASM Size](https://img.shields.io/badge/WASM%20size-%E2%89%A4%2051%20KB-brightgreen)](https://github.com/marvs8/Mainstay/actions/workflows/ci.yml)
-[![Clippy](https://img.shields.io/badge/clippy-passing-brightgreen)](https://github.com/marvs8/Mainstay/actions/workflows/ci.yml)
-[![rustfmt](https://img.shields.io/badge/rustfmt-passing-brightgreen)](https://github.com/marvs8/Mainstay/actions/workflows/ci.yml)
-[![cargo audit](https://img.shields.io/badge/cargo%20audit-high--severity%20gate-blue)](https://github.com/marvs8/Mainstay/actions/workflows/ci.yml)
+[![CI](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml/badge.svg)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
+[![WASM Size](https://img.shields.io/badge/WASM%20size-%E2%89%A4%2051%20KB-brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
+[![Clippy](https://img.shields.io/badge/clippy-passing-brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
+[![rustfmt](https://img.shields.io/badge/rustfmt-passing-brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
+[![cargo audit](https://img.shields.io/badge/cargo%20audit-high--severity%20gate-blue)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
 
-A decentralized physical infrastructure network (DePIN) built on Stellar Soroban smart contracts, creating verifiable maintenance audit trails for heavy industrial machinery.
+> Maintained under **[Stellar-Richpay](https://github.com/Stellar-Richpay)** by [@Richardkingz2019](https://github.com/Richardkingz2019) · Forked from [TwinTrustMainstay/Mainstay](https://github.com/TwinTrustMainstay/Mainstay)
 
-Mainstay solves the **Information Asymmetry** problem in asset financing — lenders don't know the true physical condition of a machine. By anchoring every maintenance event on-chain, Mainstay creates an immutable, verifiable lifecycle record that transforms industrial assets into credible DeFi collateral.
+A decentralized physical infrastructure network (DePIN) built on Stellar Soroban smart contracts, creating verifiable digital-twin maintenance audit trails for electrical, mechanical, and heavy industrial assets.
 
-## 🎯 What is Mainstay?
+RichpayAssetTwin solves the **Information Asymmetry** problem in asset financing — lenders don't know the true physical condition of a machine. By anchoring every maintenance event on-chain, RichpayAssetTwin creates an immutable, verifiable lifecycle record that transforms industrial assets into credible DeFi collateral.
 
-Mainstay is a "digital twin" registry for heavy machinery (generators, turbines, vehicles, and other industrial assets). Each asset gets an on-chain identity whose state is updated exclusively by certified engineers — verified through a Federated Engineering credential system.
+## 🎯 What is RichpayAssetTwin?
+
+RichpayAssetTwin is a "digital twin" registry for industrial and electrical/mechanical equipment (generators, turbines, transformers, fleet vehicles, and other critical assets). Each asset gets an on-chain identity whose state is updated exclusively by certified engineers — verified through a Federated Engineering credential system.
 
 Every maintenance task is:
 
@@ -20,7 +22,7 @@ Every maintenance task is:
 - **Recorded** as an immutable event on the Stellar blockchain
 - **Aggregated** into a Soroban-based Life-Cycle Contract that reflects the asset's true condition
 
-This makes Mainstay:
+This makes RichpayAssetTwin:
 
 ✅ **Trustless** (no central maintenance authority needed)  
 ✅ **Tamper-proof** (maintenance history cannot be altered or backdated)  
@@ -246,7 +248,7 @@ cargo test
 
 ## ⚠️ Known Limitations
 
-Mainstay v1 is a strong foundation, but there are several intentional constraints and current limitations that contributors and integrators should be aware of before filing issues or building integrations.
+RichpayAssetTwin v1 is a strong foundation, but there are several intentional constraints and current limitations that contributors and integrators should be aware of before filing issues or building integrations.
 
 - **No partial history recovery path**: If maintenance history is pruned (via `max_history` cap or `prune_asset_history`) or partially lost due to TTL expiry, there is currently no mechanism to reconstruct or recover the missing entries. Health snapshots (`take_health_snapshot`) mitigate data loss for scoring purposes, but the raw record detail is unrecoverable once pruned. See issue [#849](https://github.com/TwinTrustMainstay/Mainstay/issues/849).
 
@@ -329,7 +331,7 @@ See [docs/roadmap.md](docs/roadmap.md) for details.
 
 ## 🛡️ Security
 
-We take the security of Mainstay very seriously. If you discover a vulnerability, please refer to our [Security Policy](SECURITY.md) for reporting instructions.
+We take the security of RichpayAssetTwin very seriously. If you discover a vulnerability, please refer to our [Security Policy](SECURITY.md) for reporting instructions.
 
 ### Dependency Vulnerability Scanning
 - **Automated Scanning**: CI workflow runs `cargo audit` on every push and PR
@@ -358,10 +360,12 @@ See our [Contributing Guidelines](CONTRIBUTING.md) for contribution instructions
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## 🙏 Acknowledgments & Upstream Provenance
 
+- **Upstream Origin**: Forked from [TwinTrustMainstay/Mainstay](https://github.com/TwinTrustMainstay/Mainstay), preserving the complete original Git commit history (`1,793+` commits) and all original contributors (`276+` authors in `git shortlog -sn --all`).
+- **Community Fork Network**: Connected to the upstream [GitHub Fork & Network Graph](https://github.com/TwinTrustMainstay/Mainstay/forks) across the broader contributor community.
 - [Stellar Development Foundation](https://stellar.org) for Soroban
-- The global engineering community for maintaining the machines that power the world
+- The global electrical and mechanical engineering community for maintaining the machines and power infrastructure that keep the world running
 
 ## Handsoff notes
 

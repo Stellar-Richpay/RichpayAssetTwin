@@ -1,8 +1,8 @@
 [package]
-name = "mainstay-sdk"
+name = "richpay-asset-twin-sdk"
 version = "0.1.0"
 edition = "2021"
-description = "Typed Rust client helpers for Mainstay Soroban contracts"
+description = "Typed Rust client helpers for RichpayAssetTwin Soroban contracts"
 license = "MIT"
 
 [dependencies]

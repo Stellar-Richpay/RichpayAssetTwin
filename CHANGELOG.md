@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Personalized and renamed the fork under `Stellar-Richpay/RichpayAssetTwin` (maintained by `@Richardkingz2019`, forked from `TwinTrustMainstay/Mainstay` while preserving full commit history and contributor attribution).
+- Renamed the Rust SDK crate from `mainstay-sdk` to `richpay-asset-twin-sdk` (with `RichpayAssetTwinClient` and a `MainstayClient` type alias for backwards compatibility) and the benchmark crate from `mainstay-benchmarks` to `richpay-asset-twin-benchmarks`.
+
 ### Bridge and Marketplace contracts
 - Added the `bridge` contract (`contracts/bridge`): chain registration and per-chain transfer/address constraints, token allowlists, outbound token locking with destination nonces, M-of-N relayer-attested inbound releases with confirmation and replay checks, rolling outflow limits, and hash-time-locked atomic swaps (`create_swap`, `claim_swap`, and `refund_swap`).
 - The `marketplace` contract (`contracts/marketplace`) is also documented in this release's Added entries below: dynamic maintenance pricing, price history and elasticity, open and sealed-bid auctions, credential-gated bidding, winner selection, and dispute handling.

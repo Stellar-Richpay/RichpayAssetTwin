@@ -1,14 +1,14 @@
-# Mainstay Rust SDK
+# RichpayAssetTwin Rust SDK
 
-`mainstay-sdk` provides typed clients for Mainstay's Asset Registry, Engineer
+`richpay-asset-twin-sdk` provides typed clients for RichpayAssetTwin's Asset Registry, Engineer
 Registry, Lifecycle, and Lending Soroban contracts. Its bindings are generated
 from the SDK's contract interface declarations and do not depend on the
 contracts' implementation crates.
 
 ```rust
-use mainstay_sdk::{MainstayClient, SearchFilter};
+use richpay_asset_twin_sdk::{RichpayAssetTwinClient, SearchFilter};
 
-let client = MainstayClient::new(&env, &asset_registry_id);
+let client = RichpayAssetTwinClient::new(&env, &asset_registry_id);
 let page = client.search_assets(&SearchFilter {
     asset_type: None,
     manufacturer: None,
@@ -24,7 +24,7 @@ Credentialing, maintenance submission, collateral scoring, and lending use
 separate client instances because each contract is deployed at its own address:
 
 ```rust
-use mainstay_sdk::{EngineerRegistryClient, LendingClient, LifecycleClient};
+use richpay_asset_twin_sdk::{EngineerRegistryClient, LendingClient, LifecycleClient};
 
 let engineers = EngineerRegistryClient::new(&env, &engineer_registry_id);
 let status = engineers.get_credential_status(&engineer);
@@ -37,12 +37,12 @@ let loan = lending.get_loan(&borrower);
 ```
 
 The crate is included in the workspace, so it can be tested with
-`cargo test -p mainstay-sdk`.
+`cargo test -p richpay-asset-twin-sdk`.
 
 ## Resilient Cross-Contract Calls
 
-`mainstay_sdk::resilience` adds client-side service-mesh controls for calls to
-Mainstay contracts. Soroban transactions are atomic and a contract cannot retry
+`richpay_asset_twin_sdk::resilience` adds client-side service-mesh controls for calls to
+RichpayAssetTwin contracts. Soroban transactions are atomic and a contract cannot retry
 its own invocation, so these controls run in the submitting client.
 
 | Control | Type | Behaviour |
@@ -56,7 +56,7 @@ its own invocation, so these controls run in the submitting client.
 injected, so behaviour is deterministic in tests:
 
 ```rust
-use mainstay_sdk::resilience::{RetryPolicy, ServiceConfig, ServiceMesh, CallError};
+use richpay_asset_twin_sdk::resilience::{RetryPolicy, ServiceConfig, ServiceMesh, CallError};
 
 let mut mesh = ServiceMesh::new();
 mesh.register("lifecycle", ServiceConfig {
