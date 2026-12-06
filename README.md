@@ -6,7 +6,7 @@
 [![rustfmt](https://img.shields.io/badge/rustfmt-passing-brightgreen)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
 [![cargo audit](https://img.shields.io/badge/cargo%20audit-high--severity%20gate-blue)](https://github.com/Stellar-Richpay/RichpayAssetTwin/actions/workflows/ci.yml)
 
-> Maintained under **[Stellar-Richpay](https://github.com/Stellar-Richpay)** by [@Richardkingz2019](https://github.com/Richardkingz2019) · Forked from [TwinTrustMainstay/Mainstay](https://github.com/TwinTrustMainstay/Mainstay)
+> Maintained under **[Stellar-Richpay](https://github.com/Stellar-Richpay)** by [@Richardkingz2019](https://github.com/Richardkingz2019)
 
 A decentralized physical infrastructure network (DePIN) built on Stellar Soroban smart contracts, creating verifiable digital-twin maintenance audit trails for electrical, mechanical, and heavy industrial assets.
 
@@ -359,13 +359,6 @@ See our [Contributing Guidelines](CONTRIBUTING.md) for contribution instructions
 ## 📄 License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments & Upstream Provenance
-
-- **Upstream Origin**: Forked from [TwinTrustMainstay/Mainstay](https://github.com/TwinTrustMainstay/Mainstay), preserving the complete original Git commit history (`1,793+` commits) and all original contributors (`276+` authors in `git shortlog -sn --all`).
-- **Community Fork Network**: Connected to the upstream [GitHub Fork & Network Graph](https://github.com/TwinTrustMainstay/Mainstay/forks) across the broader contributor community.
-- [Stellar Development Foundation](https://stellar.org) for Soroban
-- The global electrical and mechanical engineering community for maintaining the machines and power infrastructure that keep the world running
 
 ## Handsoff notes
 
